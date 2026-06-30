@@ -28,7 +28,9 @@ st.set_page_config(
     layout='wide',
     initial_sidebar_state="expanded"
 )
-st.title("ML Algorithm Analysis Dashboard")
+#D7B5B5
+st.markdown('<h1 style="font-weight:800; color: #D7B5B5;">ML Algorithm Analysis Dashboard</h1>', unsafe_allow_html=True)
+
 
 
 supported_models = {
@@ -138,7 +140,7 @@ if(run_Algorithm): # Click on Run Algorithm Button
 
 
         elif (selected_model == 'Logistic Regression' ):
-            print('log reg calling')
+            # print('log reg calling')
             model =   train_logisticRegression_model(x_train, y_train, C)
             flag = True
 
@@ -156,7 +158,7 @@ if(run_Algorithm): # Click on Run Algorithm Button
 
 
     # Show Results
-    st.subheader("Results")
+    st.markdown('<h5 style="font-weight:600; font-size:28px; color: #8df097;">Results</h5>', unsafe_allow_html=True)
     if (flag):
         Accuracy_col, recall_col, precision_col, f1Score_col = st.columns(4)
         response = classification_metrices(y_test, y_pred)
